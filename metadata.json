@@ -1,0 +1,7 @@
+{
+  "name": "Shadow System: Level Up Life",
+  "description": "A gamified personal development dashboard inspired by Solo Leveling. Track your stats, complete daily quests, and consult the AI System to transcend your limits.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
